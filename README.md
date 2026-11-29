@@ -37,7 +37,6 @@ This project is structured using **Clean Architecture**, ensuring clear separati
 ---
 
 ## 🧠 Design Principles
-
 - Clean Architecture
 - Separation of Concerns
 - SOLID Principles
