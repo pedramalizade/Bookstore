@@ -10,7 +10,6 @@ It is designed with a clean modular structure that separates business logic from
 ---
 ## 🏗️ Architecture
 This project is structured using **Clean Architecture**, ensuring clear separation of responsibilities:
-
 - Domain Layer (Core business logic)
 - Application Layer (Use cases & business rules)
 - Infrastructure Layer (Data access & external services)
